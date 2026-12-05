@@ -1,8 +1,8 @@
-# Phase 3 – Week 3: Connecting Node.js with an LLM API
+# Phase 2 – Day 3: Connecting Node.js with an LLM API
 
 ## Overview
 
-This week focuses on understanding how a Node.js application communicates with a Large Language Model (LLM) through an API.
+This day focuses on understanding how a Node.js application communicates with a Large Language Model (LLM) through an API.
 
 The objective is to learn how to authenticate with an AI provider, construct API requests, select models, receive generated responses, and handle errors.
 
@@ -23,7 +23,7 @@ We use Groq instead of OpenAI for practical exercises because Groq provides a fr
 
 # 1. Learning Objectives
 
-By the end of this week, I should understand:
+By the end of this day, I should understand:
 
 1. API keys and authentication.
 2. API request and response structures.
@@ -1028,7 +1028,7 @@ These advanced concepts build upon the basic API communication we learned this w
 
 ---
 
-# 14. Week 3 Completion Checklist
+# 14. Day 3 Completion Checklist
 
 Use this checklist to assess whether the learning objectives have been achieved.
 
@@ -1083,7 +1083,7 @@ The following documentation should be used as references when revisiting this we
 
 # Final Summary
 
-This week established the foundation for integrating LLMs into JavaScript applications.
+This day established the foundation for integrating LLMs into JavaScript applications.
 
 The most important thing learned is that an LLM-powered application communicates with an external AI service through structured API requests and responses.
 
@@ -1106,4 +1106,4 @@ This is the foundation for the more advanced concepts that follow in the GenAI r
 
 ---
 
-*End of Phase 3 – Week 3 Learning Notes.*
+*End of Phase 2 – Day 3 Learning Notes.*
